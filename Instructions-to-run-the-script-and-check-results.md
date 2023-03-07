@@ -85,9 +85,24 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 ***
 
 9.  _D4_proportion_per_component_pregnancy__**algo**_                      
- > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
+ > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6" (for more details on the 7 algorithms please read the SAP here: https://docs.google.com/document/d/1GzhVOHsd54pa50YciZmfEpzueUhMlIsk/edit?usp=share_link&ouid=113274855056352606638&rtpof=true&sd=true)
 
-These 7 files contain the columns :
+These 7 files contain information on the specific components detected. The components are:
+
+-B   Indication indicator  <br/>
+-C    Prescriber speciality  <br/>
+-D    Primary care diagnoses <br/>
+-E   Inpatient diagnoses <br/>
+-F   Outpatient diagnoses  <br/>
+-G   Emergency visit diagnoses  <br/>
+-Fbis Hospital/specialist diagnoses unclassified  <br/>
+-H   Exemption from co-payment/special   reimbursement status <br/>
+-I   Prescribing/dispensing medications <br/>
+
+
+
+
+ The columns in the files are :
 * *  _component: "B","C","D","E","F","Fbis" ,"G","H","I"_
 * *  _medication: "gabapentin" , "pregabalin", "any gabapentinoids"_
 * *   _indication: "Epilepsy", ""Anxiety"", ""Neuropathic pain"", ""More than one"", ""None""_
