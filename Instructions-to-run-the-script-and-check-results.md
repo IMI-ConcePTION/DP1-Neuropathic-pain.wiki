@@ -57,7 +57,7 @@ These 3 objects contains the number of excluded people per each of the exclusion
 
 These 3 objects contains the number of excluded people per each of the inclusion criteria below (criteria are different if the datasource has only pregnancy data or general data)
 
-Inclusion criteria for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
+Inclusion criteria for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS):
 * to be in the cohort of women of childbearing age
 * to have a pregnancy outcome (livebirth, miscarriage, stillbirth, termination, or unknown)
 * to receive at least one prescription/dispensing for pregabalin or gabapentin during 12 months before LMP date through the end of the pregnancy
