@@ -28,8 +28,11 @@ These 2 objects contain the number of excluded dispensing/prescriptions per each
 * to be in a spell (period in which the subject is observable)
 * to be in the one year previous or during a pregnancy
 
+> The last row of each of the above mentioned files contains the final number of dispensings/prescriptions included in the study. Please check that the number of dispensing/prescriptions is reasonable
 <br/>
 <br/>
+
+
 
 ***
 
@@ -55,12 +58,16 @@ They contain the number of excluded dispensing/prescriptions per each of the exc
 These **3 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
 They contain the number of excluded people per each of the exclusion criteria below:
 
+* to have birth date and sex information
+* to be a female
 *  to receive at least one prescription/dispensing for pregabalin or gabapentin between the start and end dates
 * to be aged between 15 and 49 years at the date of the prescription/dispensing for gabapentinoids 
-* to have at least 12 months of data available before and after the prescription/dispensing for gabapentinoids
+* to be observable (criteria E F G and H refer to have at least a period in which the subject is observable)
 
 > The last row of the flowchart contains the number of women included in the cohort of women of childbearing age
 
+<br/>
+<br/>
 
 ***
 8.  _Flowchart_exclusion_criteria_gaba_pregnancy_
@@ -70,19 +77,24 @@ They contain the number of excluded people per each of the exclusion criteria be
 These 3 objects contains the number of excluded people per each of the inclusion criteria below (criteria are different if the datasource has only pregnancy data or general data)
 
 Inclusion criteria for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS):
+
 * to be in the cohort of women of childbearing age
-* to have a pregnancy outcome (livebirth, miscarriage, stillbirth, termination, or unknown)
+* to have a pregnancy type of end (from prengnancy algorithm)
 * to receive at least one prescription/dispensing for pregabalin or gabapentin during 12 months before LMP date through the end of the pregnancy
 * to be aged between 15 and 49 years at the LMP date
+<br/>
 
 Inclusion criteria for DAPs with data only on pregnant women (EFEMERIS, FISABIO and THL):
-
-* to have a pregnancy outcome (livebirth, miscarriage, stillbirth, termination, or unknown)
-* to receive at least one prescription/dispensing for pregabalin or gabapentin during the 12 months before LMP date throughout the pregnancy until the end of the pregnancy
+* to be in the study period (2006-2019)
+* to have a pregnancy type of end (from prengnancy algorithm)
 * to be aged between 15 and 49 years at the LMP date 
+* to receive at least one prescription/dispensing for pregabalin or gabapentin during the 12 months before LMP date throughout the pregnancy until the end of the pregnancy
+
 
 > The last row of each flowchart contains the number of women included in the cohort of pregnant women
 
+<br/>
+<br/>
 
 ***
 11.  _D4_proportion_per_component_pregnancy__**algo**_                      
@@ -96,10 +108,13 @@ These 7 files contain the columns :
 * *   _denominator:        Number of pregnancies with a prescription of medication of interest with data for this component_
 * *   _datasource:        name of the datasource as registered in the CDM_SOURCE datasource field_
 
-> **`Please check that the counts per strata seem reasonable`**
+> **`Please check that the counts (numerator) per strata seem reasonable`**
+
+<br/>
+<br/>
 
 ***
-The following is produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
+The following csv are produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
 12.  _D4_proportion_per_component__**algo**_                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
@@ -112,7 +127,10 @@ These 7 files contain the columns :
 * *   _denominator:        Number of pregnancies with a prescription of medication of interest with data for this component_
 * *   _datasource:        name of the datasource as registered in the CDM_SOURCE datasource field_
 
-> **`Please check that the counts per strata seem reasonable`**
+> **`Please check that the counts (numerator) per strata seem reasonable`**
+
+<br/>
+<br/>
 
 
 ***
@@ -129,6 +147,9 @@ These 7 files contain the columns :
 * * datasource:     name of the datasource as registered in the CDM_SOURCE datasource field
 
 > **`Please check that the counts per strata seem reasonable`**
+
+<br/>
+<br/>
 
 
 ***
@@ -150,4 +171,4 @@ These 7 files contain the columns :
 
 
 
-> **`Please check that the counts per strata seem reasonable`**
+> **`Please check that the counts (numerator) per strata seem reasonable`**
