@@ -11,7 +11,7 @@ If the script produces any error please contact Olga Paoletti by email or github
 ***
 ***
 
-#### Check the results produced
+### Check the results produced
 If the script runs smoothly, you will find the results tables in the **g_export** folder and the same tables masked (with the lable "<5" masking small counts) in the **g_export_smallcountsremoved** folder. **You can decide which one upload on the DRE **
 
 The script will produce the following csv files:
