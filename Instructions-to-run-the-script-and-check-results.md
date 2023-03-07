@@ -20,40 +20,10 @@ If the script runs smoothly, you will find the results tables in the **g_export*
 <br/>
 The script will produce the following csv files:
 
-1. _Flowchart_exclusion_criteria_dispensing_gaba_preg_ 
-2. _Flowchart_exclusion_criteria_dispensing_pregaba_preg_ 
 
-These 2 objects contain the number of excluded dispensing/prescriptions per each of the exclusion criteria below:
-* to be in the study period 
-* to be in a spell (period in which the subject is observable)
-* to be in the one year previous or during a pregnancy
-
-> The last row of each of the above mentioned files contains the final number of dispensings/prescriptions included in the study. Please check that the number of dispensing/prescriptions is reasonable
-<br/>
-<br/>
-
-
-
-***
-
-3. _Flowchart_exclusion_criteria_dispensing_gaba_
-4. _Flowchart_exclusion_criteria_dispensing_pregaba_
-
-These **2 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
-They contain the number of excluded dispensing/prescriptions per each of the exclusion criteria below:
-* to be in the study period 
-* to be in a spell (period in which the subject is observable)
-* to have at least 12 months of data available before and after the prescription/dispensing for gabapentinoids
-
-> The last row of each of the above mentioned files contains the final number of dispensings/prescriptions included in the study. Please check that the number of dispensing/prescriptions is reasonable
-<br/>
-<br/>
-
-***
-
-5.  _Flowchart_exclusion_criteria_gaba_
-6.  _Flowchart_exclusion_criteria_pregaba_
-7.  _Flowchart_exclusion_criteria_any_
+1.  _Flowchart_exclusion_criteria_gaba_
+2.  _Flowchart_exclusion_criteria_pregaba_
+3.  _Flowchart_exclusion_criteria_any_
 
 These **3 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
 They contain the number of excluded people per each of the exclusion criteria below:
@@ -70,9 +40,9 @@ They contain the number of excluded people per each of the exclusion criteria be
 <br/>
 
 ***
-8.  _Flowchart_exclusion_criteria_gaba_pregnancy_
-9. _Flowchart_exclusion_criteria_pregaba_pregnancy_
-10. _Flowchart_exclusion_criteria_any_pregnancy_
+4.  _Flowchart_exclusion_criteria_gaba_pregnancy_
+5. _Flowchart_exclusion_criteria_pregaba_pregnancy_
+6. _Flowchart_exclusion_criteria_any_pregnancy_
 
 These 3 objects contains the number of excluded people per each of the inclusion criteria below (criteria are different if the datasource has only pregnancy data or general data)
 
@@ -97,7 +67,24 @@ Inclusion criteria for DAPs with data only on pregnant women (EFEMERIS, FISABIO 
 <br/>
 
 ***
-11.  _D4_proportion_per_component_pregnancy__**algo**_                      
+7. _Dispensing_linked_to_pregnancy_population_ 
+
+This object contains the number of dispensing of gabapentin, pregabalin and any gabapentinoids linked to the pregnancies selected population
+
+<br/>
+<br/>
+
+***
+8. _Dispensing_linked_to_population_ 
+
+This object contains the number of dispensing of gabapentin, pregabalin and any gabapentinoids linked to the women of childbearing age selected population
+
+<br/>
+<br/>
+
+***
+
+9.  _D4_proportion_per_component_pregnancy__**algo**_                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
@@ -116,7 +103,7 @@ These 7 files contain the columns :
 ***
 The following csv are produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
-12.  _D4_proportion_per_component__**algo**_                      
+10.  _D4_proportion_per_component__**algo**_                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
@@ -134,7 +121,7 @@ These 7 files contain the columns :
 
 
 ***
-13.  _D4_proportion_per_algorithm_pregnancy__**algo**_                      
+11.  _D4_proportion_per_algorithm_pregnancy__**algo**_                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
@@ -157,7 +144,7 @@ These 7 files contain the columns :
 The following is produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
 
-14.  _D4_proportion_per_algorithm__**algo**_                      
+12.  _D4_proportion_per_algorithm__**algo**_                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
