@@ -84,7 +84,7 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 
 ***
 
-9.  _D4_proportion_per_component_pregnancy__**algo**_                      
+9.  _D4_proportion_per_component_pregnancy__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6" (for more details on the 7 algorithms please read the SAP here: https://docs.google.com/document/d/1GzhVOHsd54pa50YciZmfEpzueUhMlIsk/edit?usp=share_link&ouid=113274855056352606638&rtpof=true&sd=true)
 
 These 7 files contain information on the specific components detected. The components are:
@@ -94,13 +94,13 @@ These 7 files contain information on the specific components detected. The compo
 -D    Primary care diagnoses <br/>
 -E   Inpatient diagnoses <br/>
 -F   Outpatient diagnoses  <br/>
--G   Emergency visit diagnoses  <br/>
 -Fbis Hospital/specialist diagnoses unclassified  <br/>
+-G   Emergency visit diagnoses  <br/>
 -H   Exemption from co-payment/special   reimbursement status <br/>
 -I   Prescribing/dispensing medications <br/>
 
 
-
+<br/>
 
  The columns in the files are :
 * *  _component: "B","C","D","E","F","Fbis" ,"G","H","I"_
@@ -118,7 +118,7 @@ These 7 files contain information on the specific components detected. The compo
 ***
 The following csv are produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
-10.  _D4_proportion_per_component__**algo**_                      
+10.  _D4_proportion_per_component__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
@@ -136,7 +136,7 @@ These 7 files contain the columns :
 
 
 ***
-11.  _D4_proportion_per_algorithm_pregnancy__**algo**_                      
+11.  _D4_proportion_per_algorithm_pregnancy__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
@@ -159,7 +159,7 @@ These 7 files contain the columns :
 The following is produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
 
-12.  _D4_proportion_per_algorithm__**algo**_                      
+12.  _D4_proportion_per_algorithm__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 These 7 files contain the columns :
