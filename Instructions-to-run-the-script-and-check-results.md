@@ -1,8 +1,8 @@
 To run the script this is the checklist of what to do:
 * Download the binary file (.zip) included in this release, extract the folder, and copy it to your server
 * Open the to_run file.
-* Modify the parameters _dirinput_  with the path of the folder where your istance is stored 
-* Modify the parameters _dirpregnancy_ with the path of the folder where the output of the pregnancy script is
+* Modify the parameter _dirinput_  with the path of the folder where your istance is stored 
+* Modify the parameter _dirpregnancy_ with the path of the folder where the output of the pregnancy script is
 * Select all the lines in the to_run files and run it
 
 If the script produces any error please contact Olga Paoletti by email or github.
