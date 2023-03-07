@@ -1,3 +1,5 @@
+<br/>
+
 To run the script this is the checklist of what to do:
 * Download the binary file (.zip) included in this release, extract the folder, and copy it to your server
 * Open the to_run file.
@@ -9,11 +11,13 @@ If the script produces any error please contact Olga Paoletti by email or github
 
 
 ***
-***
+<br/>
 
 ### Check the results produced
 If the script runs smoothly, you will find the results tables in the **g_export** folder and the same tables masked (with the lable "<5" masking small counts) in the **g_export_smallcountsremoved** folder. **You can decide which one upload on the DRE **
-
+<br/>
+<br/>
+<br/>
 The script will produce the following csv files:
 
 1. _Flowchart_exclusion_criteria_dispensing_gaba_preg_ 
@@ -24,24 +28,32 @@ These 2 objects contain the number of excluded dispensing/prescriptions per each
 * to be in a spell (period in which the subject is observable)
 * to be in the one year previous or during a pregnancy
 
+<br/>
+<br/>
 
 ***
+
 3. _Flowchart_exclusion_criteria_dispensing_gaba_
 4. _Flowchart_exclusion_criteria_dispensing_pregaba_
 
-These **2 objects will not be produced for THL EFEMERIS and FISABIO** contain the number of excluded dispensing/prescriptions per each of the exclusion criteria below:
+These **2 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
+They contain the number of excluded dispensing/prescriptions per each of the exclusion criteria below:
 * to be in the study period 
 * to be in a spell (period in which the subject is observable)
 * to have at least 12 months of data available before and after the prescription/dispensing for gabapentinoids
 
 > The last row of each of the above mentioned files contains the final number of dispensings/prescriptions included in the study. Please check that the number of dispensing/prescriptions is reasonable
+<br/>
+<br/>
 
 ***
+
 5.  _Flowchart_exclusion_criteria_gaba_
 6.  _Flowchart_exclusion_criteria_pregaba_
 7.  _Flowchart_exclusion_criteria_any_
 
-These 3 objects contains the number of excluded people per each of the exclusion criteria below:
+These **3 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
+They contain the number of excluded people per each of the exclusion criteria below:
 
 *  to receive at least one prescription/dispensing for pregabalin or gabapentin between the start and end dates
 * to be aged between 15 and 49 years at the date of the prescription/dispensing for gabapentinoids 
