@@ -99,6 +99,7 @@ These 7 files contain information on the specific components detected. The compo
 -H   Exemption from co-payment/special   reimbursement status <br/>
 -I   Prescribing/dispensing medications <br/>
 
+Each DAP will contribute with some of these components (for more details see the SAP in the above link)
 
 <br/>
 
