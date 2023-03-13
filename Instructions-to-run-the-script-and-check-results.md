@@ -18,7 +18,7 @@ If the script runs smoothly, you will find the results tables in the **g_export*
 <br/>
 <br/>
 <br/>
-The script will produce the following csv files:
+The script will produce the following csv files :
 
 
 1.  _Flowchart_exclusion_criteria_gaba_
@@ -87,7 +87,13 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 9.  _D4_proportion_per_component_pregnancy__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6" (for more details on the 7 algorithms please read the SAP here: https://docs.google.com/document/d/1GzhVOHsd54pa50YciZmfEpzueUhMlIsk/edit?usp=share_link&ouid=113274855056352606638&rtpof=true&sd=true)
 
+### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
+
+<br/>
+
 These 7 files contain information on the specific components detected. The components are:
+
+<br/>
 
 -B   Indication indicator  <br/>
 -C    Prescriber speciality  <br/>
@@ -122,6 +128,11 @@ The following csv are produced only for DAPs with data on childbearing age women
 10.  _D4_proportion_per_component__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
+### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
+
+
+<br/>
+
 These 7 files contain the columns :
 * *   _component: "B","C","D","E","F","Fbis" ,"G","H","I"_
 * *   _medication: "gabapentin" , "pregabalin", "any gabapentinoids"_
@@ -139,6 +150,11 @@ These 7 files contain the columns :
 ***
 11.  _D4_proportion_per_algorithm_pregnancy__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
+
+### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
+
+
+<br/>
 
 These 7 files contain the columns :
 * * algorithm: "M1","S1","S2","S3","S4","S5","S6"
@@ -162,6 +178,10 @@ The following is produced only for DAPs with data on childbearing age women (ER,
 
 12.  _D4_proportion_per_algorithm__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
+
+### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
+
+<br/>
 
 These 7 files contain the columns :
 * *  algorithm: "M1","S1","S2","S3","S4","S5","S6"
