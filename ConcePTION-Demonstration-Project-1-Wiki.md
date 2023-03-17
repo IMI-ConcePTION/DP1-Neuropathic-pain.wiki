@@ -6,7 +6,7 @@ This is the wiki describing the scripts that enact the Demonstration Project 1 o
 
 Each step of the project is documented in a separate Statistical Analysis Plan (SAP), which is operationalised in a separate script
 
-### 1. Algorithms for identifying neurodevelopmental outcomes in children
+### 1. Methods for controlling by indication for prescriptions: application to medications for neuropathic pain
 
 The focus of the demonstration project 1 (DP1 WP1) is to investigate how the indication of the prescribed/dispensed medication can be identified in large administrative health care databases, using medications used during pregnancy to treat neuropathic pain as a motivation example. 
 
