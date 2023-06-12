@@ -167,10 +167,13 @@ These 7 files contain the columns :
 * * algorithm: "M1","S1","S2","S3","S4","S5","S6"
 * * medication: "gabapentin" , "pregabalin", "any gabapentinoids"
 * * Year at pregnancy start:        year in which the pregnancy started "2006-2012" , "2013-2019"
-* * indication:        approved indication         string        """Epilepsy"",""Anxiety"",""Neuropathic pain"",""More than one"",""None""
+* * indication:        approved indication         string        "Epilepsy","Anxiety","Neuropathic pain","More than one","including neuropathic pain","including anxiety","including epilepsy","None"
 * * numerator:      Number of pregnancies with the indication                  
 * * denominator:        Number of pregnancies with a prescription of medication of interest with data for this component                
 * * datasource:     name of the datasource as registered in the CDM_SOURCE datasource field
+
+## Please note that the column indication contains also the levels: "including neuropathic pain","including anxiety","including epilepsy". They have been added in v1.4 to better describe the category ""More than one""
+
 
 > **`Please check that the counts per strata seem reasonable`**
 
@@ -194,11 +197,11 @@ These 7 files contain the columns :
 * *  algorithm: "M1","S1","S2","S3","S4","S5","S6"
 * *  medication: "gabapentin" , "pregabalin", "any gabapentinoids"
 * *  Year at pregnancy start:        year in which the pregnancy started "2006-2012" , "2013-2019"
-* *  indication:        approved indication         string        """Epilepsy"",""Anxiety"",""Neuropathic pain"",""More than one"",""None""
+* * indication:        approved indication         string        "Epilepsy","Anxiety","Neuropathic pain","More than one","including neuropathic pain","including anxiety","including epilepsy","None"
 * *  numerator:      Number of pregnancies with the indication                  
 * *  denominator:        Number of pregnancies with a prescription of medication of interest with data for this component                
 * *  datasource:     name of the datasource as registered in the CDM_SOURCE datasource field
 
-
+## Please note that the column indication contains also the levels: "including neuropathic pain","including anxiety","including epilepsy". They have been added in v1.4 to better describe the category ""More than one""
 
 > **`Please check that the counts (numerator) per strata seem reasonable`**
