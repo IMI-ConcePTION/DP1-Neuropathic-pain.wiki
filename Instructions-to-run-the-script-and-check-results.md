@@ -20,20 +20,30 @@ If the script runs smoothly, you will find the results tables in the **g_export*
 <br/>
 The script will produce the following csv files :
 
-1. _Table_number_of_women_and_pregnancies_
+1. _Table_number_of_pregnancies_
 
-This objects contains the number of pregnancies in the age group 15-49 detected  and, for some DAPs, the number of women aged 15-49 during the study period
+**This object will not be produced for THL EFEMERIS and FISABIO** . <br/>
+This object contains the number of pregnancies detected by the pregnancy algorithm. We select only pregnacies of women between 15 and 49 years of age at start of pregnacy
+
+<br/>
+<br/>
+
+***
+2. _Table_number_of_women_and_pregnancies_
+
+**This object will be produced for THL EFEMERIS and FISABIO only** . <br/>
+This object contains the number of pregnancies detected by the pregnancy algorithm. We select only pregnacies of women between 15 and 49 years of age at start of pregnacy. It also contains the number of women aged 15-49 during the study period
 
 <br/>
 <br/>
 
 ***
 
-2.  _Flowchart_exclusion_criteria_gaba_
-3.  _Flowchart_exclusion_criteria_pregaba_
-4.  _Flowchart_exclusion_criteria_any_
+3.  _Flowchart_exclusion_criteria_gaba_
+4.  _Flowchart_exclusion_criteria_pregaba_
+5.  _Flowchart_exclusion_criteria_any_
 
-These **3 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
+**These 3 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
 They contain the number of excluded people per each of the exclusion criteria below:
 
 * to have birth date and sex information
@@ -48,9 +58,9 @@ They contain the number of excluded people per each of the exclusion criteria be
 <br/>
 
 ***
-5.  _Flowchart_exclusion_criteria_gaba_pregnancy_
-6. _Flowchart_exclusion_criteria_pregaba_pregnancy_
-7. _Flowchart_exclusion_criteria_any_pregnancy_
+6.  _Flowchart_exclusion_criteria_gaba_pregnancy_
+7. _Flowchart_exclusion_criteria_pregaba_pregnancy_
+8. _Flowchart_exclusion_criteria_any_pregnancy_
 
 These 3 objects contains the number of excluded people per each of the inclusion criteria below (criteria are different if the datasource has only pregnancy data or general data)
 
@@ -75,7 +85,7 @@ Inclusion criteria for DAPs with data only on pregnant women (EFEMERIS, FISABIO 
 <br/>
 
 ***
-8. _Dispensing_linked_to_pregnancy_population_ 
+9. _Dispensing_linked_to_pregnancy_population_ 
 
 This object contains the number of dispensing of gabapentin, pregabalin and any gabapentinoids linked to the pregnancies selected population
 
@@ -83,7 +93,7 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 <br/>
 
 ***
-9. _Dispensing_linked_to_population_ 
+10. _Dispensing_linked_to_population_ 
 
 This object contains the number of dispensing of gabapentin, pregabalin and any gabapentinoids linked to the women of childbearing age selected population
 
@@ -92,7 +102,7 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 
 ***
 
-10.  _D4_proportion_per_component_pregnancy__**algo**                      
+11.  _D4_proportion_per_component_pregnancy__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6" (for more details on the 7 algorithms please read the SAP here: https://docs.google.com/document/d/1GzhVOHsd54pa50YciZmfEpzueUhMlIsk/edit?usp=share_link&ouid=113274855056352606638&rtpof=true&sd=true)
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
@@ -133,7 +143,7 @@ Each DAP will contribute with some of these components (for more details see the
 ***
 The following csv are produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
-11.  _D4_proportion_per_component__**algo**                   
+12.  _D4_proportion_per_component__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
@@ -156,7 +166,7 @@ These 7 files contain the columns :
 
 
 ***
-12.  _D4_proportion_per_algorithm_pregnancy__**algo**                   
+13.  _D4_proportion_per_algorithm_pregnancy__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
@@ -187,7 +197,7 @@ These 7 files contain the columns :
 The following is produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
 
-13.  _D4_proportion_per_algorithm__**algo**                      
+14.  _D4_proportion_per_algorithm__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
