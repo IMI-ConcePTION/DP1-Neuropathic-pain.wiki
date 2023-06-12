@@ -20,10 +20,17 @@ If the script runs smoothly, you will find the results tables in the **g_export*
 <br/>
 The script will produce the following csv files :
 
+1. _Table_number_of_women_and_pregnancies_
+This objects contains the number of pregnancies in the age group 15-49 detected  and, for some DAPs, the number of women aged 15-49 during the study period
 
-1.  _Flowchart_exclusion_criteria_gaba_
-2.  _Flowchart_exclusion_criteria_pregaba_
-3.  _Flowchart_exclusion_criteria_any_
+<br/>
+<br/>
+
+***
+
+2.  _Flowchart_exclusion_criteria_gaba_
+3.  _Flowchart_exclusion_criteria_pregaba_
+4.  _Flowchart_exclusion_criteria_any_
 
 These **3 objects will not be produced for THL EFEMERIS and FISABIO** . <br/>
 They contain the number of excluded people per each of the exclusion criteria below:
@@ -40,9 +47,9 @@ They contain the number of excluded people per each of the exclusion criteria be
 <br/>
 
 ***
-4.  _Flowchart_exclusion_criteria_gaba_pregnancy_
-5. _Flowchart_exclusion_criteria_pregaba_pregnancy_
-6. _Flowchart_exclusion_criteria_any_pregnancy_
+5.  _Flowchart_exclusion_criteria_gaba_pregnancy_
+6. _Flowchart_exclusion_criteria_pregaba_pregnancy_
+7. _Flowchart_exclusion_criteria_any_pregnancy_
 
 These 3 objects contains the number of excluded people per each of the inclusion criteria below (criteria are different if the datasource has only pregnancy data or general data)
 
@@ -67,7 +74,7 @@ Inclusion criteria for DAPs with data only on pregnant women (EFEMERIS, FISABIO 
 <br/>
 
 ***
-7. _Dispensing_linked_to_pregnancy_population_ 
+8. _Dispensing_linked_to_pregnancy_population_ 
 
 This object contains the number of dispensing of gabapentin, pregabalin and any gabapentinoids linked to the pregnancies selected population
 
@@ -75,7 +82,7 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 <br/>
 
 ***
-8. _Dispensing_linked_to_population_ 
+9. _Dispensing_linked_to_population_ 
 
 This object contains the number of dispensing of gabapentin, pregabalin and any gabapentinoids linked to the women of childbearing age selected population
 
@@ -84,7 +91,7 @@ This object contains the number of dispensing of gabapentin, pregabalin and any 
 
 ***
 
-9.  _D4_proportion_per_component_pregnancy__**algo**                      
+10.  _D4_proportion_per_component_pregnancy__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6" (for more details on the 7 algorithms please read the SAP here: https://docs.google.com/document/d/1GzhVOHsd54pa50YciZmfEpzueUhMlIsk/edit?usp=share_link&ouid=113274855056352606638&rtpof=true&sd=true)
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
@@ -125,7 +132,7 @@ Each DAP will contribute with some of these components (for more details see the
 ***
 The following csv are produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
-10.  _D4_proportion_per_component__**algo**                   
+11.  _D4_proportion_per_component__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
@@ -148,7 +155,7 @@ These 7 files contain the columns :
 
 
 ***
-11.  _D4_proportion_per_algorithm_pregnancy__**algo**                   
+12.  _D4_proportion_per_algorithm_pregnancy__**algo**                   
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
@@ -176,7 +183,7 @@ These 7 files contain the columns :
 The following is produced only for DAPs with data on childbearing age women (ER, ARS, UOSL, SAIL, SNDS)
 
 
-12.  _D4_proportion_per_algorithm__**algo**                      
+13.  _D4_proportion_per_algorithm__**algo**                      
  > with **algo** that can take values :"M1","S1","S2","S3","S4","S5","S6"
 
 ### Please for now check the tables with the  _M1 underscore since they are the main analysis ones. Later, if they are ok, you can go ahead checking also the other 6 tables (_S1,..., -S6) 
