@@ -22,7 +22,7 @@ The script will produce the following csv files :
 
 1. _Table_number_of_pregnancies_
 
-**This object will not be produced for THL EFEMERIS and FISABIO** . <br/>
+**This object will be produced for THL EFEMERIS and FISABIO only** . <br/>
 This object contains the number of pregnancies detected by the pregnancy algorithm. We select only pregnacies of women between 15 and 49 years of age at start of pregnacy
 
 <br/>
@@ -31,7 +31,7 @@ This object contains the number of pregnancies detected by the pregnancy algorit
 ***
 2. _Table_number_of_women_and_pregnancies_
 
-**This object will be produced for THL EFEMERIS and FISABIO only** . <br/>
+**This object will not be produced for THL EFEMERIS and FISABIO** . <br/>
 This object contains the number of pregnancies detected by the pregnancy algorithm. We select only pregnacies of women between 15 and 49 years of age at start of pregnacy. It also contains the number of women aged 15-49 during the study period
 
 <br/>
