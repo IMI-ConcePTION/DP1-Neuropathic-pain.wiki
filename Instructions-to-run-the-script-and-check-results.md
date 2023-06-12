@@ -21,6 +21,7 @@ If the script runs smoothly, you will find the results tables in the **g_export*
 The script will produce the following csv files :
 
 1. _Table_number_of_women_and_pregnancies_
+
 This objects contains the number of pregnancies in the age group 15-49 detected  and, for some DAPs, the number of women aged 15-49 during the study period
 
 <br/>
